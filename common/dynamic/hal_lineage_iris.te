@@ -1,0 +1,5 @@
+# Binder IPC between the client and the server, in both directions for the callbacks
+binder_call(hal_lineage_iris_client, hal_lineage_iris_server)
+binder_call(hal_lineage_iris_server, hal_lineage_iris_client)
+
+hal_attribute_service(hal_lineage_iris, hal_lineage_iris_service)
